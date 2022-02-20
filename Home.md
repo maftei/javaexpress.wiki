@@ -9,11 +9,15 @@ Also I am using VMs with centos7.
 
 
 pipeline {
+
     agent any
     environment{
+
         PATH = "/opt/maven/bin:$PATH"
     }
+
     stages{
+
       stage("Git Clone"){
         steps{
             git credentialsId: 'GIT_HUB_CREDENTIALS', url: 'https://github.com/maftei/javaexpress.git'
