@@ -1,6 +1,6 @@
 Welcome to the javaexpress wiki!
 
-This project is a simple spring-boot application which has behind a Jenkns server, docker server, and k8s server.
+This project is a simple spring-boot application which has behind a Jenkins server, docker server, and k8s server.
 
 Below you can find my jenkins pipeline which is in  progress, I have build the image an publish it to docker hub(up to here is doing the build automatcly with maven and I am using Poll SCM(cron job) for automatically trigger the master branch), and made manually the yaml file for k8s. I am working to do it automatically.
 
@@ -54,4 +54,5 @@ pipeline {
 
 
 
+![jenkinspipiline](https://user-images.githubusercontent.com/16056355/154835087-4be02fb7-c480-4217-ad30-6067117f0905.PNG)
 
