@@ -56,7 +56,7 @@ pipeline {
 
 }
 
-
+This is the yaml file to deploy the app in k8s
 
 ![yamlFileforK8s](https://user-images.githubusercontent.com/16056355/155832731-5fabdc45-179c-4626-9076-9d4346cbac7e.PNG)
 
