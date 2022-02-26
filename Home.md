@@ -58,6 +58,7 @@ pipeline {
 
 
 
+![yamlFileforK8s](https://user-images.githubusercontent.com/16056355/155832731-5fabdc45-179c-4626-9076-9d4346cbac7e.PNG)
 
 
 ![jenkinspipiline](https://user-images.githubusercontent.com/16056355/154835087-4be02fb7-c480-4217-ad30-6067117f0905.PNG)
