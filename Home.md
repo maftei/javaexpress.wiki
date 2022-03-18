@@ -50,7 +50,15 @@ pipeline {
             sh 'docker push  andrei4455/springjavaexpress-docker-demo:springjavaexpress-docker-demo'
         }
     }
+        stage ('Deployto k8S cluster') {
+      steps{
+          kubernetesDeploy(
+              configs: 'javaexpress2.yaml',
+              kubeconfigId: 'KUBERENETES_CLUSTER_CONFIG',
+              enableConfigSubstitution: true)
+      }
     
+    }
 }
 
 }
