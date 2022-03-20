@@ -49,19 +49,17 @@ pipeline {
         steps{
             sh 'docker push  andrei4455/springjavaexpress-docker-demo:springjavaexpress-docker-demo'
         }
-    }
-using kuberentes plugin from jenkins
-        stage ('Deployto k8S cluster') {
+    }           
+    stage ('Deployto k8S cluster'  using kuberentes plugin from jenkins) {
           steps{
               kubernetesDeploy(
               configs: 'javaexpress2.yaml',
               kubeconfigId: 'KUBERENETES_CLUSTER_CONFIG',
               enableConfigSubstitution: true)
       }
-    
     }
-using kubectl CLI from jenkins server
-      stage('Deploy to k8s cluster'){
+       using kubectl CLI from jenkins server
+    stage('Deploy to k8s cluster'){
         steps{
             sh 'kubectl apply -f javaexpress2.yaml'
         }
