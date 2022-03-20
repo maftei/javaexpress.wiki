@@ -78,4 +78,6 @@ This is the yaml file to deploy the app in k8s
 Here is the app from k8s and the test from Postman:
 ![PostmanJavaexpress](https://user-images.githubusercontent.com/16056355/155855238-9cef92ab-daa3-44b8-81ac-719bb433f1ba.PNG)
 ![k8sjavaexpressTest](https://user-images.githubusercontent.com/16056355/155855241-e21f7394-a968-419f-a0d9-cf28c929f27a.PNG)
+![image](https://user-images.githubusercontent.com/16056355/159158334-ab604ff8-e940-48c3-bd30-98a0337f67a3.png)
+
 
