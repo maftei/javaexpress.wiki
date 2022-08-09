@@ -1,3 +1,8 @@
+Below you can find my pipeline for Continous Integration part as I am using multibranch pipline startegy.
+
+
+
+
 pipeline {
     agent any
     environment{
